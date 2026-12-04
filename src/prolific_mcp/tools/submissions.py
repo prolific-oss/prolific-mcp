@@ -57,9 +57,8 @@ async def bulk_approve_submissions(
 
     Provide either `submission_ids` alone, or `study_id` together with
     `participant_ids` — never a mix. This only approves; there is no
-    equivalent tool for rejecting or requesting a return, by design (per
-    Marcus's own ask on DCT-368: automate clearly-safe approvals, never
-    rejection).
+    equivalent tool for rejecting or requesting a return, by design:
+    clearly-safe approvals can be automated, rejection cannot.
 
     Fire-and-forget: the response is a generic acknowledgement that the
     request was queued, not per-submission results — call
